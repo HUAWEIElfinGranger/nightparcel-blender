@@ -1,0 +1,34 @@
+[
+  {
+    "frame": 94,
+    "mae": 5.28363,
+    "p99": 60,
+    "max": 258,
+    "match": "e4c07527048c02382794037d3fce61cf3b3c941246f05bc1f4c4f51babe0990d",
+    "rerender": "d4c0ff41412afb529977c08d04bfd84e7801d9c9a0fb30c06faefb72875e3420"
+  },
+  {
+    "frame": 250,
+    "mae": 5.07178,
+    "p99": 63,
+    "max": 255,
+    "match": "06de4c8c4cf567d6731ec5079fc61c72f50e854716e843d31be8b2b0774be044",
+    "rerender": "74160e857cfc3e214bf38b08435928b969a85cfb4590db596a8d3b02a04c1efa"
+  },
+  {
+    "frame": 420,
+    "mae": 5.02657,
+    "p99": 59,
+    "max": 259,
+    "match": "d27500b7a726f4c2baa51cb73ff5495ee83a63b347ad3b568187b30d75488e60",
+    "rerender": "5499ec9cd810960c8b4c0c459191416d58c6ed4ec70788aad9471707ce219df4"
+  },
+  {
+    "frame": 467,
+    "mae": 5.07683,
+    "p99": 61,
+    "max": 261,
+    "match": "72d99508a8adba9e5f5d3961a821878c1130f54f45014f9b401df26ca464e12f",
+    "rerender": "f4b0c287ef3444d92702e771bb9e364c5964ea13af440489a2d52470de3fbcaf"
+  }
+]

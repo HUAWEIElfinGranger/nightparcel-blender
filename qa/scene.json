@@ -1,0 +1,159 @@
+{
+  "version": "5.0.0",
+  "source_sha256": "fa088e4c19a03156909d0a7983f654efa635c1675a46ec4aee8bd527940c4055",
+  "scene": "Scene",
+  "scenes": 1,
+  "objects": 1085,
+  "meshes": 1020,
+  "materials": 27,
+  "collections": [
+    "C | Bracket / stray",
+    "C | Rua / courier",
+    "CAM | Rain route",
+    "FX | Slant rain",
+    "L | Stall glow",
+    "P | Dropped parcel",
+    "S | Rain lane"
+  ],
+  "object_types": {
+    "EMPTY": 1,
+    "MESH": 1020,
+    "ARMATURE": 2,
+    "CURVE": 49,
+    "LIGHT": 9,
+    "CAMERA": 4
+  },
+  "actions": 41,
+  "frame_range": [
+    1,
+    576
+  ],
+  "fps": 24.0,
+  "units": [
+    "METRIC",
+    1.0
+  ],
+  "engine": "CYCLES",
+  "device": "CPU",
+  "denoiser": "OPENIMAGEDENOISE",
+  "use_denoising": true,
+  "resolution": [
+    1024,
+    576,
+    100
+  ],
+  "samples": 32,
+  "view": "AgX",
+  "look": "AgX - Medium High Contrast",
+  "exposure": 0.2800000011920929,
+  "gamma": 1.0,
+  "format": [
+    "PNG",
+    "RGB",
+    "16"
+  ],
+  "path": "//..\\04_render\\SH01\\f_",
+  "markers": [
+    [
+      1,
+      "SH01",
+      "SH01 / Drop"
+    ],
+    [
+      145,
+      "SH02",
+      "SH02 / Reach"
+    ],
+    [
+      289,
+      "SH03",
+      "SH03 / Tug"
+    ],
+    [
+      433,
+      "SH04",
+      "SH04 / Release"
+    ]
+  ],
+  "resources": {
+    "external": [],
+    "libraries": 0,
+    "fonts": [],
+    "cache_files": 0,
+    "movieclips": 0,
+    "volumes": 0,
+    "fonts_external": [],
+    "scripts": [],
+    "images": [],
+    "sequencer": true,
+    "particle_systems": 0,
+    "rigid_body_world": false,
+    "rigid_bodies": 0,
+    "modifier_types": {
+      "BEVEL": 854,
+      "WEIGHTED_NORMAL": 854
+    },
+    "missing_materials_or_bindings": [],
+    "missing_nodes": [],
+    "empty_meshes": [],
+    "affected_meshes": [],
+    "linked_or_locked": [],
+    "unused": []
+  },
+  "rigs": {
+    "Rua": {
+      "bones": 15,
+      "keyed_bones": [
+        "Bicep.L",
+        "Bicep.R",
+        "Boot.L",
+        "Boot.R",
+        "Calf.L",
+        "Calf.R",
+        "Elbow.L",
+        "Elbow.R",
+        "Glove.L",
+        "Glove.R",
+        "Hood",
+        "Jacket",
+        "Thigh.L",
+        "Thigh.R"
+      ],
+      "bound_parts": 50,
+      "keys": 34894
+    },
+    "Bracket": {
+      "bones": 11,
+      "keyed_bones": [
+        "Camera",
+        "Chassis",
+        "Clamp.L",
+        "Clamp.R",
+        "Jack.L",
+        "Jack.R",
+        "Ram.L",
+        "Ram.R",
+        "Wheel.L",
+        "Wheel.R"
+      ],
+      "bound_parts": 60,
+      "keys": 30052
+    }
+  },
+  "camera_key_counts": {
+    "SH01 / Drop": 392,
+    "SH02 / Reach": 392,
+    "SH03 / Tug": 392,
+    "SH04 / Release": 392
+  },
+  "rain_ripples": 19,
+  "rain_sheets": 3,
+  "motion": {
+    "box_all_corners_in_frame": 576,
+    "box_center_in_frame": 576,
+    "stationary_camera_steps": 0,
+    "bound_grip_centers_within_handle_bounds": 784,
+    "tested_grip_centers": 784,
+    "clipped_box_frames": []
+  }
+}

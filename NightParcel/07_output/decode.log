@@ -1,0 +1,25 @@
+ffmpeg -v error -threads 4 -xerror -i NightParcel.mp4 -progress pipe:1 -f null -
+frame=375
+fps=0.00
+stream_0_0_q=-0.0
+bitrate=N/A
+total_size=N/A
+out_time_us=15625000
+out_time_ms=15625000
+out_time=00:00:15.625000
+dup_frames=0
+drop_frames=0
+speed=30.8x
+progress=continue
+frame=576
+fps=0.00
+stream_0_0_q=-0.0
+bitrate=N/A
+total_size=N/A
+out_time_us=24000000
+out_time_ms=24000000
+out_time=00:00:24.000000
+dup_frames=0
+drop_frames=0
+speed=29.9x
+progress=end
